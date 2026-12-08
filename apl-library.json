@@ -1,0 +1,20 @@
+{
+  "name": "hep_ml",
+  "package": "hep_ml",
+  "version": "1.0.0",
+  "title": "مكتبة hep_ml — مكتبة hep_ml للغة APL للغة APL",
+  "description": "مكتبة hep_ml للغة APL. كلمات عربية للغة APL تلف حزمة hep_ml.",
+  "entry": "hep_ml_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "hep_ml"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "hep_ml"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-hep_ml"
+}

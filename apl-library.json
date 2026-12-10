@@ -3,7 +3,7 @@
  "package": "hep_ml",
  "version": "1.0.0",
  "title": "مكتبة hep_ml للغة APL",
- "description": "مكتبة hep_ml للغة APL. كلمات عربية للغة APL تلف حزمة hep_ml.",
+ "description": "تعلّم آلي لفيزياء الطاقة العالية بأسماء عربية: تحويل المتغيّرات وتصنيفها.",
  "entry": "hep_ml_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
